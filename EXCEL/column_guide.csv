@@ -1,0 +1,165 @@
+column,group
+point_id,point
+curve_id,point
+source,point
+dK_MPa_sqrt_m,point
+dadN_mm_per_cycle,point
+log10_dK,point
+log10_dadN,point
+stage,point
+src_row,point
+local_id,curve metadata
+material,curve metadata
+material_group,curve metadata
+R,curve metadata
+R_text,curve metadata
+frequency_Hz,curve metadata
+frequency_text,curve metadata
+temperature_K,curve metadata
+temperature_text,curve metadata
+temperature_nominal,curve metadata
+environment,curve metadata
+environment_class,curve metadata
+h2_pressure_MPa,curve metadata
+specimen_geometry,curve metadata
+thickness_mm,curve metadata
+width_mm,curve metadata
+test_standard,curve metadata
+reference,curve metadata
+data_origin,curve metadata
+is_duplicate_curve,curve metadata
+dup_of,curve metadata
+notes,curve metadata
+yield_strength_MPa,harmonised material property
+uts_MPa,harmonised material property
+elongation_pct,harmonised material property
+youngs_modulus_GPa,harmonised material property
+grain_size_um,harmonised material property
+fracture_toughness_MPa_sqrt_m,harmonised material property
+dK_threshold_MPa_sqrt_m,harmonised material property
+s460__Pmax_N,source-specific (s460)
+s460__Pmin_N,source-specific (s460)
+s460__P_N,source-specific (s460)
+s460__Pre_Crack_Length_mm,source-specific (s460)
+s460__Scale_px_mm,source-specific (s460)
+s460__Reference_Notch_x_position_px,source-specific (s460)
+s460__Reference_Notch_y_position_px,source-specific (s460)
+hydrogen__P_MPa,source-specific (hydrogen)
+hydrogen__grade,source-specific (hydrogen)
+nickel__grain_size_min_um,source-specific (nickel)
+nickel__grain_size_max_um,source-specific (nickel)
+nickel__grain_size_diff_phases,source-specific (nickel)
+nickel__ht1_temp_K,source-specific (nickel)
+nickel__ht1_time_h,source-specific (nickel)
+nickel__ht1_cool_rate_K_per_s,source-specific (nickel)
+nickel__ht2_temp_K,source-specific (nickel)
+nickel__ht2_time_h,source-specific (nickel)
+nickel__ht2_cool_rate_K_per_s,source-specific (nickel)
+nickel__ht3_temp_K,source-specific (nickel)
+nickel__ht3_time_h,source-specific (nickel)
+nickel__ht3_cool_rate_K_per_s,source-specific (nickel)
+nickel__loading_time_s,source-specific (nickel)
+nickel__unloading_time_s,source-specific (nickel)
+nickel__load_shape,source-specific (nickel)
+nickel__atmosphere_pressure,source-specific (nickel)
+nickel__Ni_wt_pct,source-specific (nickel)
+nickel__Cr_wt_pct,source-specific (nickel)
+nickel__Co_wt_pct,source-specific (nickel)
+nickel__Mo_wt_pct,source-specific (nickel)
+nickel__Al_wt_pct,source-specific (nickel)
+nickel__Ti_wt_pct,source-specific (nickel)
+nickel__Fe_wt_pct,source-specific (nickel)
+nickel__C_wt_pct,source-specific (nickel)
+nickel__B_wt_pct,source-specific (nickel)
+nickel__Zr_wt_pct,source-specific (nickel)
+nickel__Si_wt_pct,source-specific (nickel)
+nickel__Nb_wt_pct,source-specific (nickel)
+nickel__Mn_wt_pct,source-specific (nickel)
+nickel__Cu_wt_pct,source-specific (nickel)
+nickel__P_wt_pct,source-specific (nickel)
+nickel__Ca_wt_pct,source-specific (nickel)
+nickel__Mg_wt_pct,source-specific (nickel)
+nickel__S_wt_pct,source-specific (nickel)
+nickel__Sn_wt_pct,source-specific (nickel)
+nickel__Pb_wt_pct,source-specific (nickel)
+nickel__Bi_wt_pct,source-specific (nickel)
+nickel__Ag_wt_pct,source-specific (nickel)
+nickel__W_wt_pct,source-specific (nickel)
+nickel__Ta_wt_pct,source-specific (nickel)
+nickel__Hf_wt_pct,source-specific (nickel)
+nickel__Re_wt_pct,source-specific (nickel)
+nickel__Y2O3_wt_pct,source-specific (nickel)
+nickel__crack_type,source-specific (nickel)
+hea__Processing_history,source-specific (hea)
+hea__Phases,source-specific (hea)
+hea__Uniform_elongation,source-specific (hea)
+hea__Elongation_to_failure,source-specific (hea)
+hea__Sample_geometry,source-specific (hea)
+hea__Sample_dimension,source-specific (hea)
+hea__Kth_MPa_m0_5,source-specific (hea)
+hea__Paris_slope_m,source-specific (hea)
+hea__Published_date,source-specific (hea)
+complex_alloy__authors,source-specific (complex_alloy)
+complex_alloy__source_of_the_publication,source-specific (complex_alloy)
+complex_alloy__year_of_publication,source-specific (complex_alloy)
+complex_alloy__institution,source-specific (complex_alloy)
+complex_alloy__country_region,source-specific (complex_alloy)
+complex_alloy__funding_agency,source-specific (complex_alloy)
+complex_alloy__types_of_fatigue_data,source-specific (complex_alloy)
+complex_alloy__method_of_extraction,source-specific (complex_alloy)
+complex_alloy__atomic_level_structure,source-specific (complex_alloy)
+complex_alloy__ratio_type_in_the_name,source-specific (complex_alloy)
+complex_alloy__composition_at,source-specific (complex_alloy)
+complex_alloy__glass_transition_temperature_C,source-specific (complex_alloy)
+complex_alloy__thermomechanical_processing,source-specific (complex_alloy)
+complex_alloy__surface_treatment,source-specific (complex_alloy)
+complex_alloy__ingot_shape,source-specific (complex_alloy)
+complex_alloy__ingot_size_mm,source-specific (complex_alloy)
+complex_alloy__types_of_fatigue_tests,source-specific (complex_alloy)
+complex_alloy__fatigue_machine,source-specific (complex_alloy)
+complex_alloy__load_control,source-specific (complex_alloy)
+complex_alloy__failure_criterion,source-specific (complex_alloy)
+complex_alloy__critical_cross_section_size_of_specimens_mm,source-specific (complex_alloy)
+complex_alloy__stress_concentration_factor_of_specimens,source-specific (complex_alloy)
+complex_alloy__rating_score,source-specific (complex_alloy)
+additive__authors,source-specific (additive)
+additive__source_of_the_publication,source-specific (additive)
+additive__year_of_publication,source-specific (additive)
+additive__institution,source-specific (additive)
+additive__country_and_region,source-specific (additive)
+additive__funding_agency,source-specific (additive)
+additive__types_of_fatigue_data,source-specific (additive)
+additive__method_of_extraction,source-specific (additive)
+additive__AM_machine,source-specific (additive)
+additive__power_W,source-specific (additive)
+additive__scan_speed_mm_s,source-specific (additive)
+additive__hatch_space_m,source-specific (additive)
+additive__layer_thickness_m,source-specific (additive)
+additive__preheat_temperature_C,source-specific (additive)
+additive__direciton_of_specimen,source-specific (additive)
+additive__AM_environment,source-specific (additive)
+additive__scan_pattern,source-specific (additive)
+additive__layer_scan_rotation,source-specific (additive)
+additive__voltage_V,source-specific (additive)
+additive__current_A,source-specific (additive)
+additive__speed_function,source-specific (additive)
+additive__powder_feed_rate_g_s,source-specific (additive)
+additive__wire_feed_rate_mm_s,source-specific (additive)
+additive__types_of_feedstock,source-specific (additive)
+additive__size_of_feedstock_m,source-specific (additive)
+additive__processing_sequence_and_parameters,source-specific (additive)
+additive__types_of_fatigue_tests,source-specific (additive)
+additive__fatigue_machine,source-specific (additive)
+additive__load_control,source-specific (additive)
+additive__critical_cross_section_size_of_specimens_mm,source-specific (additive)
+additive__stress_concentration_factor_of_specimens,source-specific (additive)
+additive__rating_score,source-specific (additive)
+offshore__Offshore,source-specific (offshore)
+offshore__Affiliation,source-specific (offshore)
+offshore__TypeOfData,source-specific (offshore)
+offshore__TestType,source-specific (offshore)
+offshore__QuantityOfCoupons,source-specific (offshore)
+offshore__TestMachine,source-specific (offshore)
+offshore__P_max_kN,source-specific (offshore)
+offshore__Corrosion,source-specific (offshore)
+offshore__Notes,source-specific (offshore)
